@@ -23,9 +23,9 @@ akunnya, izin Fikham di tiap akun.
 
 - [x] **Wanda** (2026-12-30): @wanda_subagent_bot, bridge Mode 1,
       supervisor + counter, bukti Pong + counter ke-1/ke-2.
-- [ ] **Ultron**: Fikham buat bot (mis. @ultron_subagent_bot) →
-      token kartu aman di chat Ultron → pasang pola sama →
-      bukti Ping/counter/heartbeat/tes negatif.
+- [x] **Ultron** (2026-12-30): @ultron_subagent_bot, bridge Mode 1,
+      supervisor + counter, bukti counter ke-1 10.06 WIB + react/typing/balasan.
+      Sisa verifikasi webhook kosong.
 - [ ] **Museang**: sama, setelah Ultron terbukti.
 
 ## Fase 3 — Pabrik satu konteks
