@@ -25,7 +25,7 @@ akunnya, izin Fikham di tiap akun.
       supervisor + counter, bukti Pong + counter ke-1/ke-2.
 - [x] **Ultron** (2026-12-30): @ultron_subagent_bot, bridge Mode 1,
       supervisor + counter, bukti counter ke-1 10.06 WIB + react/typing/balasan.
-      Sisa verifikasi webhook kosong.
+
 - [ ] **Museang**: sama, setelah Ultron terbukti.
 
 ## Fase 3 — Pabrik satu konteks
