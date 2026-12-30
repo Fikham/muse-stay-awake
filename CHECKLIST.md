@@ -5,6 +5,10 @@ Contoh jadi: Wanda @wanda_subagent_bot, 2026-12-30.
 
 ## 0. Persiapan (Fikham)
 
+- [ ] Siapkan prompt langsung Master dari `PROMPTS.md`: brief relay hub
+      bisa ditandai cek keamanan di sisi agent (terjadi di Ultron dan
+      Museang), arahan resmi langsung Master yang menembusnya.
+
 - [ ] Fikham buat bot di BotFather: nama `<Agent> Subagent`,
       username `@<agent>_subagent_bot`.
 - [ ] Fikham `/start` ke bot dari Telegram-nya (bot hidup, chat pribadi ada).

@@ -47,3 +47,5 @@
   jalan; aturan berbagi umum tiap agent tidak berubah karenanya.
 - Rollout satu-satu: Wanda terbukti dulu, baru Ultron, lalu Museang.
   Persiapan full dulu, baru pabrik satu konteks dan night shift.
+
+- Detail prompt berhasil dan halangan tiap agent ada di `PROMPTS.md`.

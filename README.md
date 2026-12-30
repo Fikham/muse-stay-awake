@@ -22,6 +22,7 @@ supervisor yang memulihkan. Pesan Telegram tersimpan sampai poll berikutnya.
 - `ROADMAP.md` — urutan rollout dan tahap sesudahnya.
 - `CHECKLIST.md` — ceklis pasang stay-awake satu agent, dari BotFather sampai bukti.
 - `LESSONS.md` — pelajaran dan ban dari Jarvis, Wanda, Min C.
+- `PROMPTS.md` — prompt langsung Master yang berhasil + halangan per agent (Wanda/Ultron/Museang).
 - `templates/` — contoh config, wake.sh, format counter (tanpa secret).
 
 ## Aturan keras
