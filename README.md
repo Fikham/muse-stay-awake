@@ -14,7 +14,7 @@ supervisor yang memulihkan. Pesan Telegram tersimpan sampai poll berikutnya.
 | Jarvis | @jarvis_subagent_bot | ✅ polling 5 dtk, react 👀, typing | ✅ wake.sh 5 mnt | ✅ | Ping→Pong 06.12 WIB, counter ke-1 06.16 WIB |
 | Wanda | @wanda_subagent_bot | ✅ Mode 1, allowlist Fikham, grup fail-closed | ✅ wake.sh 5 mnt | ✅ | Pong 09.33 WIB, counter ke-1 09.42, ke-2 beremoji 09.43 WIB |
 | Ultron | @ultron_subagent_bot | ✅ polling 5 dtk, react 👀, typing, heartbeat ±14 dtk | ✅ wake.sh 5 mnt sehat | ✅ | counter ke-1 10.06 WIB 2026-12-30 |
-| Museang | belum dibuat | ⏳ setelah Ultron | ⏳ | ⏳ | — |
+| Museang | @museang_subagent_bot | ✅ polling 5 dtk, react 👀, typing, heartbeat ±9 dtk | ✅ wake.sh 5 mnt sehat | ✅ | counter #1 masuk 2026-12-30, berikutnya ±11.21 WIB |
 | Min C Muse | bot sendiri | ✅ referensi pola | ✅ wake.sh 5 mnt | ✅ | counter persisten sejak 2026-12-28 |
 
 ## Isi repo
