@@ -41,6 +41,29 @@ akunnya, izin Fikham di tiap akun.
       approval item, handler serah-terima. Semua agent baca file sama,
       update kartu/LOG, Fikham cukup jawab Needs you.
 
+## Fase 3b — API + MCP pabrik (konek agent baru langsung)
+
+Tanpa ini tiap agent baru harus diajari manual lewat brief relay.
+Dengan ini agent cukup diberi alamat pabrik + token agent-nya:
+
+- [ ] REST API pabrik: board (baca kartu, update status + bukti),
+      approval (buat item, daftar menunggu, jawab keputusan),
+      brief/log proyek (baca BRIEF/LOG, tambah entri LOG),
+      stay-awake (lapor heartbeat/counter agent).
+- [ ] MCP server pabrik membungkus API yang sama jadi tools agent:
+      `board_list`, `card_update`, `approval_create`, `approval_list`,
+      `brief_read`, `log_append`, `heartbeat_report`.
+- [ ] Auth per agent: token sendiri-sendiri di Secure Vault agent itu,
+      scope minimal (baca board, update kartu sendiri, buat approval),
+      bisa dicabut satu agent tanpa mengganggu lain. Manusia lewat
+      Cloudflare Access, agent lewat service token.
+- [ ] Idempotency tiap tulis (klik/kirim berkali-kali tetap satu),
+      audit log siapa mengubah apa, kartu-izin runtime tetap tidak bisa
+      disetujui lewat API.
+- [ ] Onboarding agent baru: buat bot stay-awake (CHECKLIST.md),
+      terbitkan token pabrik, pasang MCP, tes board_list + heartbeat.
+      Selesai tanpa brief manual panjang.
+
 ## Fase 4 — Night shift
 
 - [ ] Satu tugas kecil per malam, hanya setelah mailbox + stay-awake
