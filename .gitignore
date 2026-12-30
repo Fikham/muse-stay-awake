@@ -1,0 +1,8 @@
+.env
+*.token
+*token*
+counter.json
+state.json
+wake.log
+heartbeat.json
+queue/
